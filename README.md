@@ -7,7 +7,7 @@ Se irá completando el Portafolio de acuerdo al dominio de las siguientes Plataf
 * Google Sheet
 * MS Office Excel
 * Python - Numpy - Pandas - Scipy - Scikit_learn - Tensorflow - Keras - Spark
-  * [https://github.com/Maucerdae/DataScience_2026/blob/main/Modulo08_Unidad03_Clase07.%20Prueba%20-%20Reconocimiento%20de%20im%C3%A1genes%20con%20redes%20neuronales%20convolutivas_20260331_v3.ipynb]
+  * [Prueba CNN ](https://github.com/Maucerdae/DataScience_2026/blob/main/Modulo08_Unidad03_Clase07.%20Prueba%20-%20Reconocimiento%20de%20im%C3%A1genes%20con%20redes%20neuronales%20convolutivas_20260331_v3.ipynb)
 * Power BI
   * [M9 SuperStore](https://github.com/Maucerdae/DataAnalystMinHUB2025/blob/main/M9_Evaluacion_Final_Superstore_dataset_v5.pbix)
 * PostgreSQL
